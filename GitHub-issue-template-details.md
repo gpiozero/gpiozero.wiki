@@ -1,6 +1,6 @@
 ## How to find your operating system version
 
-If you are using Raspbian, you can see information about your operating system by running `cat /etc/os-release` in a terminal. We just need to know the version name.
+If you are using Raspbian, you can see information about your operating system by running `cat /etc/os-release` in a terminal. We just need to know the version name. The current latest version is Raspbian Stretch, and the previous version is Raspbian Jessie.
 
 ## How to find your Pi model
 
